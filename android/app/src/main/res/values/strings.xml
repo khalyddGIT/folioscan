@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FolioScan</string>
+    <string name="title_activity_main">FolioScan</string>
+    <string name="package_name">com.folioscan.app</string>
+    <string name="custom_url_scheme">com.folioscan.app</string>
+</resources>
